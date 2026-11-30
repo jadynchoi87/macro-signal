@@ -1,30 +1,30 @@
 {
-  "updated_at": "2026-11-29T03:56:06",
-  "macro_score": 29.0,
-  "opportunity_score": 85,
-  "regime": "공포",
+  "updated_at": "2026-11-30T04:30:48",
+  "macro_score": 24.0,
+  "opportunity_score": 95,
+  "regime": "극공포",
   "regime_signal": "GREEN",
   "backtest": {
-    "avg_return_3m": 9.0,
-    "win_rate": 71.3,
-    "sample_n": 174
+    "avg_return_3m": 9.8,
+    "win_rate": 95.3,
+    "sample_n": 43
   },
   "red_indicators": [
     "VIX",
     "HYG",
     "US10Y",
+    "GOLD",
     "EEM",
     "NASDAQ",
     "KOSPI",
     "SOXX"
   ],
   "green_indicators": [
-    "VIX_ACCEL",
-    "GOLD"
+    "VIX_ACCEL"
   ],
   "signal_counts": {
-    "green": 2,
+    "green": 1,
     "yellow": 5,
-    "red": 7
+    "red": 8
   }
 }
