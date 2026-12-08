@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-07T04:37:47",
-  "macro_score": 31.0,
+  "updated_at": "2026-12-08T08:35:37",
+  "macro_score": 25.0,
   "opportunity_score": 85,
   "regime": "공포",
   "regime_signal": "GREEN",
@@ -11,23 +11,19 @@
   },
   "red_indicators": [
     "VIX",
-    "SKEW",
     "HYG",
     "US10Y",
     "EEM",
-    "DXY",
     "NASDAQ",
     "KOSPI",
     "SOXX"
   ],
   "green_indicators": [
-    "VIX_ACCEL",
-    "USDKRW",
     "GOLD"
   ],
   "signal_counts": {
-    "green": 3,
-    "yellow": 2,
-    "red": 9
+    "green": 1,
+    "yellow": 6,
+    "red": 7
   }
 }
