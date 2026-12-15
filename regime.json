@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-14T10:59:42",
-  "macro_score": 27.7,
+  "updated_at": "2026-12-15T17:02:22",
+  "macro_score": 29.5,
   "opportunity_score": 85,
   "regime": "공포",
   "regime_signal": "GREEN",
@@ -26,7 +26,7 @@
   ],
   "signal_counts": {
     "green": 3,
-    "yellow": 2,
+    "yellow": 3,
     "red": 8
   }
 }
