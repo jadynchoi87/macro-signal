@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-17T03:32:32",
-  "macro_score": 29.5,
+  "updated_at": "2026-12-18T02:44:33",
+  "macro_score": 27.5,
   "opportunity_score": 85,
   "regime": "공포",
   "regime_signal": "GREEN",
@@ -21,12 +21,11 @@
   ],
   "green_indicators": [
     "VIX_ACCEL",
-    "GOLD",
-    "WTI"
+    "GOLD"
   ],
   "signal_counts": {
-    "green": 3,
-    "yellow": 3,
+    "green": 2,
+    "yellow": 4,
     "red": 8
   }
 }
