@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-25T03:22:46",
-  "macro_score": 34.0,
+  "updated_at": "2026-12-26T03:22:18",
+  "macro_score": 36.2,
   "opportunity_score": 85,
   "regime": "공포",
   "regime_signal": "GREEN",
@@ -13,7 +13,6 @@
     "SKEW",
     "HYG",
     "US10Y",
-    "EEM",
     "DXY",
     "NASDAQ",
     "KOSPI",
@@ -27,6 +26,6 @@
   "signal_counts": {
     "green": 3,
     "yellow": 3,
-    "red": 8
+    "red": 7
   }
 }
